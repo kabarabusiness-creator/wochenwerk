@@ -23,12 +23,21 @@ Danach `http://localhost:8765` öffnen. Es werden keine Pakete benötigt. Die er
 - Jour fixe mit Agenda, Termin, Protokoll und ICS-Kalenderexport
 - Wochenweise lokale Speicherung sowie JSON-Backup und -Import
 - Telefon- und Videobereich mit Rufnummernübergabe an eine installierte Telefon-App
-- Experimentelle Browser-Audio-/Videogespräche und Live-Chat für zwei Personen über WebRTC
+- 1:1-Chatansicht mit Gesprächsliste, Nachrichtenblasen und einem beim Arbeiten geöffneten Chatfenster unten rechts
+- Ungelesen-Zähler nur für tatsächlich empfangene Nachrichten bei ausgeblendeter Unterhaltung
+- Enter zum Senden, Shift + Enter für Zeilenumbrüche
+- Experimentelle Browser-Audio-/Videogespräche und Chat-Datenkanal für zwei Personen über WebRTC
 - Externer Jitsi-Raum als Videoalternative
 
 ## Vorhandene Daten
 
 Die Speicherung verwendet weiterhin denselben lokalen Schlüssel `wochenwerk-v1`. Bereits vorhandene Wochen, Aufgaben und Notizen bleiben beim Wechsel auf diese Version erhalten. Bisherige persönliche Check-ins werden Person 1 zugeordnet; für Person 2 entsteht ein separater Check-in. Die Namen lassen sich über „Namen ändern“ anpassen. Ein JSON-Backup vor größeren Änderungen ist trotzdem sinnvoll. Daten anderer Browser, Geräte oder Datei-/Web-Adressen werden nicht automatisch übernommen.
+
+## Status des gemeinsamen Arbeitsbereichs
+
+Die Chatoberfläche ist kein fertiger geschützter Team-Messenger. Es wurden noch kein Cloud-Tarif und kein Backend freigegeben oder eingerichtet. Aufgaben und Check-ins bleiben lokal. Der vorgesehene Inhaber-Zugang ist noch nicht angelegt; der zweite Zugang wurde auf später verschoben. Es werden keine Einladungen automatisch versendet.
+
+Der 1:1-Chat nutzt bis zu einer späteren Backend-Anbindung weiterhin die manuelle WebRTC-Verbindung. Anzeigenamen sind nicht authentifiziert. Keine Online-Anzeige, keine Lesebestätigung und keine Nachrichten werden simuliert. Beide Chatansichten zeigen denselben Sitzungsverlauf. Ohne offene Direktverbindung ist das Senden gesperrt. Es gibt kein Cloud-Archiv und keine Zustellung an abwesende Personen.
 
 ## Audio, Video und Live-Chat
 
