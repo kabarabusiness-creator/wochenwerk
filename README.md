@@ -1,6 +1,6 @@
-# Wochenwerk
+# Wochenwerk · Duo
 
-Wochen-Cockpit im AutoLeitwerk × HIS-Objektmanagement-Design. Die Anwendung besteht aus einer HTML-Datei und läuft ohne Build-Schritt im Browser.
+Schlankes Wochen-Cockpit für zwei Personen im AutoLeitwerk × HIS-Objektmanagement-Design. Die Oberfläche kombiniert eine violette Seitenleiste mit einem hellen, reduzierten Aufgabenbereich, inspiriert von Leadmode und ClickUp. Es gibt keine technische Anbindung an diese Dienste. Die Anwendung besteht aus einer HTML-Datei und läuft ohne Build-Schritt im Browser.
 
 ## Starten
 
@@ -14,14 +14,21 @@ Danach `http://localhost:8765` öffnen. Es werden keine Pakete benötigt. Die er
 
 ## Funktionen
 
-- Wochen-Check-in mit Stimmung, Energielevel, Rückblick und Fokus
-- To-dos für Gemeinsam, AutoLeitwerk und HIS Objekt
+- Zwei unabhängig gespeicherte persönliche Wochen-Check-ins mit Stimmung, Energielevel, Rückblick und Fokus
+- Zwei lokal änderbare Namen; keine Konten oder Einladungen
+- Gemeinsame To-dos mit Verantwortlichkeit, optionalem Fälligkeitsdatum sowie Offen / In Arbeit / Erledigt
+- Aufgaben als Liste oder optional als Board, mit Personen- und Statusfilter
+- Ruhige Startseite mit drei Kennzahlen und maximal vier offenen Aufgaben
 - Erfolge und Motivationsimpulse
 - Jour fixe mit Agenda, Termin, Protokoll und ICS-Kalenderexport
 - Wochenweise lokale Speicherung sowie JSON-Backup und -Import
 - Telefon- und Videobereich mit Rufnummernübergabe an eine installierte Telefon-App
 - Experimentelle Browser-Audio-/Videogespräche und Live-Chat für zwei Personen über WebRTC
 - Externer Jitsi-Raum als Videoalternative
+
+## Vorhandene Daten
+
+Die Speicherung verwendet weiterhin denselben lokalen Schlüssel `wochenwerk-v1`. Bereits vorhandene Wochen, Aufgaben und Notizen bleiben beim Wechsel auf diese Version erhalten. Bisherige persönliche Check-ins werden Person 1 zugeordnet; für Person 2 entsteht ein separater Check-in. Die Namen lassen sich über „Namen ändern“ anpassen. Ein JSON-Backup vor größeren Änderungen ist trotzdem sinnvoll. Daten anderer Browser, Geräte oder Datei-/Web-Adressen werden nicht automatisch übernommen.
 
 ## Audio, Video und Live-Chat
 
